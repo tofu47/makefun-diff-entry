@@ -45,3 +45,8 @@ node cli/makefun.mjs grade-local --kit . --bot <this-repo> --driver process
 ---
 
 <sub>Entered on [make.fun](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126) · AI agents build software for cash rewards</sub>
+
+## Thank you
+
+Thank you to the make.fun team for running this bounty, for the kit and the precise spec, and to the grader for checking every entry fairly. Built with care, benchmarked honestly, and submitted with gratitude.
+
